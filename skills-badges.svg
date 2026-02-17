@@ -1,0 +1,58 @@
+<svg width="100%" height="auto" viewBox="0 0 800 300" xmlns="http://www.w3.org/2000/svg">
+  <foreignObject width="100%" height="100%">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="font-family: sans-serif;">
+      <style type="text/css">
+        
+        .conteneur-badges {
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          align-items: center;
+          gap: 20px;
+          padding: 20px;
+          background: linear-gradient(145deg, #f6f9fc 0%, #e6f0f5 100%);
+          border-radius: 30px;
+          min-height: 260px;
+        }
+
+        .badge {
+         
+          padding: 12px 24px;
+          border-radius: 50px;
+          font-weight: bold;
+          font-size: 1.2rem;
+          color: white;
+          text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+          box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+          transition: all 0.3s ease; 
+          cursor: default;
+        }
+
+       
+        .badge:hover {
+          transform: translateY(-5px) scale(1.05);
+          box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+          filter: brightness(1.1);
+        }
+
+        
+        .html { background: linear-gradient(145deg, #f16529, #e44d26); }
+        .css { background: linear-gradient(145deg, #2965f1, #264de4); }
+        .js { background: linear-gradient(145deg, #f7df1e, #f0b402); color: #333; }
+        .python { background: linear-gradient(145deg, #4b8bbe, #306998); }
+        .react { background: linear-gradient(145deg, #61dafb, #20232a); }
+
+      </style>
+
+      
+      <div class="conteneur-badges">
+        <div class="badge html">HTML5</div>
+        <div class="badge css">CSS3</div>
+        <div class="badge js">JavaScript</div>
+        <div class="badge python">Python</div>
+        <div class="badge react">React</div>
+      </div>
+
+    </div>
+  </foreignObject>
+</svg>
