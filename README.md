@@ -33,27 +33,6 @@ Développeur web avec une passion pour le design et l'expérience utilisateur. J
   
 </div>
 
-<br>
-
-## 📈 GitHub en bref
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=votre-nom-utilisateur&show_icons=true&hide_title=true&count_private=true&hide=prs&theme=default" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=votre-nom-utilisateur&hide_border=true" />
-</div>
-
-
-
-## 📬 Restons en contact
-
-<div align="center">
-  
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=social&logo=linkedin)]([https://linkedin.com/in/votreprofil](https://www.linkedin.com/in/mayssa-ochy-2101b6331?utm_source=share_via&utm_content=profile&utm_medium=member_android))
-  
-</div>
 
 ---
 
